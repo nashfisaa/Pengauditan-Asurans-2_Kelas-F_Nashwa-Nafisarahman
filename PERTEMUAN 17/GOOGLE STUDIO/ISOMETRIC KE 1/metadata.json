@@ -1,6 +1,0 @@
-{
-  "name": "Studio Isometrik 3D",
-  "description": "Aplikasi pembangun diorama dan kota isometrik 3D interaktif berbasis WebGL dengan model arsitektur prosedural.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
